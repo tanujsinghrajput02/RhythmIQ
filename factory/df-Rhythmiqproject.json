@@ -1,0 +1,16 @@
+{
+	"name": "df-Rhythmiqproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "6a416b25-6c57-48c5-828c-c347fed979f0",
+		"tenantId": "eba8c535-1de2-4063-885e-9f425504481b"
+	}
+}
