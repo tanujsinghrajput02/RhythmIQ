@@ -1,0 +1,19 @@
+# A sample job for rhythmiq_dab
+
+resources:
+  jobs:
+    rhythmiq_job:
+      name: RhythmIQ_Workflow
+
+      tasks:
+        - task_key: silver_layer
+          notebook_task:
+            notebook_path: ../src/silver/silver_Dimensions.ipynb
+
+        - task_key: gold_layer
+          depends_on:
+            - task_key: silver_layer
+
+          pipeline_task:
+            pipeline_id: ${resources.pipelines.rhythmiq_dab_etl.id}
+            full_refresh: false
