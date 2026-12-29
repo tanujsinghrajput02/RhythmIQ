@@ -1,0 +1,22 @@
+bundle:
+  name: rhythmiq_dab
+
+include:
+  - resources/*.yml
+
+variables:
+  catalog:
+    description: Unity Catalog name
+    default: rhythmiq_catalog
+
+  schema:
+    description: Target schema name
+    default: gold
+
+targets:
+  dev:
+    mode: production
+    default: true
+
+    workspace:
+      root_path: /Workspace/Users/${workspace.current_user.userName}/.bundle/${bundle.name}/${bundle.target}
